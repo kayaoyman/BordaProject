@@ -1,0 +1,2 @@
+../Core/Src/semaphore.c:23:6:producer	4
+../Core/Src/semaphore.c:58:6:consumer	1

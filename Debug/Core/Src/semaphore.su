@@ -1,0 +1,2 @@
+../Core/Src/semaphore.c:23:6:producer	128	static
+../Core/Src/semaphore.c:58:6:consumer	168	static

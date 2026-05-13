@@ -1,0 +1,7 @@
+../Core/Src/blemodule.c:11:6:bleSend	1
+../Core/Src/blemodule.c:16:6:bleWait	1
+../Core/Src/blemodule.c:20:5:bleWaitConnection	3
+../Core/Src/blemodule.c:31:6:bleAdvertise	2
+../Core/Src/blemodule.c:43:6:bleSendnoDelay	1
+../Core/Src/blemodule.c:47:6:bleSetup	1
+../Core/Src/blemodule.c:60:6:statCalc	7

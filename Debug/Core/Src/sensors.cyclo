@@ -1,0 +1,3 @@
+../Core/Src/sensors.c:13:7:tmp102sensorRead	6
+../Core/Src/sensors.c:49:7:bme280MimicRead	1
+../Core/Src/sensors.c:54:7:sgp30MimicRead	1

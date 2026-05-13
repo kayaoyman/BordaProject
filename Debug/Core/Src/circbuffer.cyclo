@@ -1,0 +1,3 @@
+../Core/Src/circbuffer.c:8:6:bufferInit	2
+../Core/Src/circbuffer.c:18:6:bufferAdd	4
+../Core/Src/circbuffer.c:36:5:bufferRead	4

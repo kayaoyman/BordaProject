@@ -1,0 +1,3 @@
+../Core/Src/circbuffer.c:8:6:bufferInit	24	static
+../Core/Src/circbuffer.c:18:6:bufferAdd	24	static
+../Core/Src/circbuffer.c:36:5:bufferRead	24	static

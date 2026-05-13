@@ -1,0 +1,4 @@
+../Core/Src/medianfilter.c:9:6:filterInit	24	static
+../Core/Src/medianfilter.c:15:6:filterSort	32	static
+../Core/Src/medianfilter.c:27:6:filterAdd	16	static
+../Core/Src/medianfilter.c:41:7:filterResult	56	dynamic
